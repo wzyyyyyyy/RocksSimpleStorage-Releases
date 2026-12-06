@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/wzyyyyyyy/RocksSimpleStorage-Releases"
-version = "0.1.0-beta.1"
+version = "0.1.1-beta.1"
 
 [info]
 name = "Rock's Simple Storage"
@@ -16,7 +16,7 @@ platform = "win-x64"
 preserve = ["mods/RocksStorage/config/"]
 
 [variants."".deps]
-"github.com/LiteLDev/LeviLamina" = ">=26.60.8 <26.61.0"
+"github.com/LiteLDev/LeviLamina" = ">=26.60.8"
 
 [[variants."".assets]]
 type = "mcmod"
@@ -28,7 +28,7 @@ platform = "win-x64"
 preserve = ["mods/RocksStorage/config/"]
 
 [variants."26_60".deps]
-"github.com/LiteLDev/LeviLamina" = ">=26.60.8 <26.61.0"
+"github.com/LiteLDev/LeviLamina" = ">=26.60.8"
 
 [[variants."26_60".assets]]
 type = "mcmod"
