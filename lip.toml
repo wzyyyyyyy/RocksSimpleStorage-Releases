@@ -1,0 +1,35 @@
+format = 4
+id = "github.com/wzyyyyyyy/RocksSimpleStorage-Releases"
+version = "0.1.0-beta.1"
+
+[info]
+name = "Rock's Simple Storage"
+description = "A storage network with searchable terminals, crafting, and automation for Minecraft Bedrock Edition."
+tags = ["storage", "inventory", "automation", "utility", "redstone"]
+logo = "https://raw.githubusercontent.com/wzyyyyyyy/RocksSimpleStorage-Releases/refs/tags/v{{version}}/assets/icon.png"
+
+# Windows client.
+
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+preserve = ["mods/RocksStorage/config/"]
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = ">=26.60.8 <26.61.0"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/RocksStorage-v{{version}}-client-win-x64.zip"]
+
+[[variants."26_60"]]
+side = "client"
+platform = "win-x64"
+preserve = ["mods/RocksStorage/config/"]
+
+[variants."26_60".deps]
+"github.com/LiteLDev/LeviLamina" = ">=26.60.8 <26.61.0"
+
+[[variants."26_60".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/RocksStorage-v{{version}}-client-win-x64.zip"]

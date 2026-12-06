@@ -1,10 +1,10 @@
-# Rock’s Simple Storage
+# Rock��s Simple Storage
 
-English | [简体中文](README.zh-CN.md)
+English | [��������](README.zh-CN.md)
 
-Rock’s Simple Storage brings a centralized storage system to Minecraft Bedrock Edition. Connect chests and other containers to search, store, retrieve, and craft items from a terminal. Use cables, filters, and automation devices to organize your storage.
+Rock��s Simple Storage brings a centralized storage system to Minecraft Bedrock Edition. Connect chests and other containers to search, store, retrieve, and craft items from a terminal. Use cables, filters, and automation devices to organize your storage.
 
-This project is a port of [Tom’s Simple Storage](https://github.com/tom5454/Toms-Storage).
+This project is a port of [Tom��s Simple Storage](https://github.com/tom5454/Toms-Storage).
 
 ## Features
 
@@ -27,40 +27,32 @@ The terminal supports Chinese names, full Pinyin and initials, as well as filter
 | Bedrock Dedicated Server | 1.26.60.6 |
 | Loader | LeviLamina 26.60.13 |
 
-For multiplayer, install matching versions of Rock’s Simple Storage on both the client and the server.
+The current beta release provides a Windows client build. A server build is not included in this release.
+
+For multiplayer, install matching versions of Rock��s Simple Storage on both the client and the server.
 
 ## Download and installation
 
-Download the file for your environment from this repository’s **Releases** page.
+Download the file for your environment from this repository��s **Releases** page.
 
 | File | Purpose |
 | --- | --- |
 | `RocksStorage-v<version>-client-win-x64.zip` | Windows client |
-| `RocksStorage-v<version>-server-win-x64.zip` | Windows dedicated server |
 | `RocksStorage-v<version>-client.lip.zip` | Offline client package |
-| `RocksStorage-v<version>-server.lip.zip` | Offline server package |
-| `RocksStorage-v<version>-all.lip.zip` | Offline package containing both client and server builds |
 
-To install manually, extract the appropriate `-win-x64.zip` to a temporary folder, then place its contents in the game instance’s or server’s `mods/RocksStorage/` directory. Keep the included `manifest.json`, DLL, and `resource_packs` directory together. Restart the game or server after installation.
-
-To install the offline server package with Lip, run the following command from the server directory, replacing the path with the location of your download:
-
-```powershell
-lip install "C:\Downloads\RocksStorage-v0.1.0-server.lip.zip"
-```
+To install manually, extract the appropriate `-win-x64.zip` to a temporary folder, then place its contents in the game instance��s or server��s `mods/RocksStorage/` directory. Keep the included `manifest.json`, DLL, and `resource_packs` directory together. Restart the game or server after installation.
 
 The offline client package can be installed through a version of LeviLauncher that supports Lip format 4.
 
 ## Reporting issues
 
-Please describe the problem on this repository’s **Issues** page and include:
+Please describe the problem on this repository��s **Issues** page and include:
 
-- Your Rock’s Simple Storage, Minecraft, and LeviLamina versions.
+- Your Rock��s Simple Storage, Minecraft, and LeviLamina versions.
 - Whether you are playing in a single-player world or on a dedicated server.
 - Steps to reproduce, the expected result, and what happened.
 - Relevant screenshots and client or server logs.
 
 ## Acknowledgments
 
-Thanks to the author and contributors of Tom’s Simple Storage for creating the original project.
-
+Thanks to the author and contributors of Tom��s Simple Storage for creating the original project.
