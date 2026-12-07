@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/wzyyyyyyy/RocksSimpleStorage-Releases"
-version = "0.1.1-beta.1"
+version = "0.1.1-beta.2"
 
 [info]
 name = "Rock's Simple Storage"
@@ -33,3 +33,29 @@ preserve = ["mods/RocksStorage/config/"]
 [[variants."26_60".assets]]
 type = "mcmod"
 urls = ["https://{{id}}/releases/download/v{{version}}/RocksStorage-v{{version}}-client-win-x64.zip"]
+
+# Bedrock Dedicated Server.
+
+[[variants.""]]
+side = "server"
+platform = "win-x64"
+preserve = ["mods/RocksStorage/config/"]
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = ">=26.60.8"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/RocksStorage-v{{version}}-server-win-x64.zip"]
+
+[[variants."26_60"]]
+side = "server"
+platform = "win-x64"
+preserve = ["mods/RocksStorage/config/"]
+
+[variants."26_60".deps]
+"github.com/LiteLDev/LeviLamina" = ">=26.60.8"
+
+[[variants."26_60".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/RocksStorage-v{{version}}-server-win-x64.zip"]
